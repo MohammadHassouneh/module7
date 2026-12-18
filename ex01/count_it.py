@@ -3,8 +3,8 @@ import sys
 
 if len(sys.argv) > 1:
 	
-	for param in sys.argv:
-		print (f"{param}: {len(param)}")	
+	for i in range(1,len(sys.argv)):
+		print (f"{sys.argv[i]}: {len(sys.argv[i])}")	
 
 else:
 
